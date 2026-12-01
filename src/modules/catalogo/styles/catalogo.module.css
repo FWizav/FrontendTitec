@@ -1149,3 +1149,13 @@
     outline: 2px solid var(--color-primario);
     outline-offset: 2px;
 }
+
+/* Error de carga con reintento (catálogo) */
+.errorCargaTexto {
+    margin: 0 0 16px;
+}
+
+.botonReintentarDetalle {
+    margin: 0 auto 16px;
+    display: block;
+}
